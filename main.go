@@ -120,7 +120,7 @@ func getAttrInt(attrs map[string]interface{}, name string, defaultValue int) int
 
 func main() {
 	if len(os.Args) < 2 {
-		fmt.Fprintln(os.Stderr, "Usage: go run convert.go <input.json> [output.md]")
+		fmt.Fprintln(os.Stderr, "Usage: pm2md <input.json> [output.md]")
 		os.Exit(1)
 	}
 
