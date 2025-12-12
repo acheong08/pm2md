@@ -145,8 +145,10 @@ func main() {
 		os.Exit(1)
 	}
 
-	// Serialize to markdown
-	markdown := TipTapSerializer.Serialize(doc)
+	// Serialize to markdown with tight lists (no blank lines between items)
+	markdown := TipTapSerializer.Serialize(doc, map[string]interface{}{
+		"tightLists": true,
+	})
 
 	if len(os.Args) >= 3 {
 		outputFile := os.Args[2]
